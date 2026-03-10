@@ -1,0 +1,6 @@
+@BlueBit_HostAddress = http://localhost:5090
+
+GET {{BlueBit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
